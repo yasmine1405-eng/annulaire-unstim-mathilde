@@ -1,3 +1,4 @@
 Titre
 Bibliotheque
-Salle informatique 
+Salle de danse
+ 
